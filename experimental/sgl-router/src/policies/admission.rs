@@ -600,7 +600,7 @@ fn is_cache_candidate_admitted(
         })
 }
 
-fn compare_cache_candidates(
+pub(crate) fn compare_cache_candidates(
     left: &CacheCandidate,
     right: &CacheCandidate,
     proposal: &CacheCandidateProposal,
